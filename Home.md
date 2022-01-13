@@ -3,7 +3,7 @@
 1. Invite the bot by clicking [here](https://discord.com/api/oauth2/authorize?client_id=723665963123343480&permissions=286269440&scope=bot%20applications.commands)
 2. Setup a new channel using `/dvc setup`
 3. Test it out by joining the newly created voice channel
-4. Set your settings by looking at the cheat sheet below
+4. Set your settings for newly created channels:
 
 |Setting|Command|Inheritance|Default|
 |-|-|-|-|
