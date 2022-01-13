@@ -1,6 +1,6 @@
-## /blacklist add <word>
+## /blacklist add
 Adds a word to the blacklist
-## /blacklist remove <word>
+## /blacklist remove
 Removes a word from the blacklist
 ## /blacklist clear
 Empties the blacklist
