@@ -23,7 +23,7 @@
 - [/default](https://github.com/Pawl-Patrol/Dynamic-Voice-Channels/wiki/default-commands)
 - [/blacklist](https://github.com/Pawl-Patrol/Dynamic-Voice-Channels/wiki/blacklist-commands)
 - [/bot](https://github.com/Pawl-Patrol/Dynamic-Voice-Channels/wiki/bot-commands)
-## Issues
+## Troubleshooting
 ### Permissions
 Most of the time the bot isn't working because it is missing permissions. Make sure the bot has all required permissions.
 - Use `/bot permcheck` to check for missing permissions
