@@ -16,4 +16,3 @@ Most of the time the bot isn't working because it is missing permissions. Make s
 - If you trust this bot, try out administrator permissions (DO NOT TRUST BOTS JUST BECAUSE THEY'RE OPEN SOURCE)
 ### If it still doesn't work
 Go to [issues](https://github.com/Pawl-Patrol/Dynamic-Voice-Channels/issues)
-## Installation
