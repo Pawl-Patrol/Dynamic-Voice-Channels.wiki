@@ -1,3 +1,6 @@
+## Default permissions
+- The created channel inherits the permission overwrites of its parent
+- The user who joined the channel gets permissions to `view`, `manage`, `connect` to and `speak` in the created channel
 ## /default name
 Configures the default name of created channels
 |Tag|Description|Example|
